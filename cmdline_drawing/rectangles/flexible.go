@@ -1,10 +1,34 @@
 package rectangles
 
+import "fmt"
+
 // Erwartet zwei Seitenlängen `height` und `width`.
 // Zeichnet ein Rechteck mit diesen Seitenlängen auf der Konsole.
 // Die Zeichen für Rand und Füllung des Rechtecks werden als Parameter erwartet.
 func DrawRectangle(height, width int, inner, outer string) {
-	// TODO
+	line := 0
+	if line == 0 {
+		for ix := 0; ix < width-1; ix++ {
+			fmt.Print(outer)
+		}
+		fmt.Println(outer)
+		line++
+	}
+
+	for line < height-1 {
+		fmt.Print(outer)
+		for ix := 0; ix < width-2; ix++ {
+			fmt.Print(inner)
+		}
+		fmt.Println(outer)
+		line++
+	}
+	if line == height-1 {
+		for ix := 0; ix < width-1; ix++ {
+			fmt.Print(outer)
+		}
+		fmt.Println(outer)
+	}
 }
 
 // REMARKS
