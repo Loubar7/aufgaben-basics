@@ -8,6 +8,20 @@ package strings
 // passende öffnende Klammer gegeben hat.
 // Die Funktion soll true liefern, falls der String korrekt geklammert ist.
 func CheckParentheses(s string) bool {
-	// TODO
-	return false
+	i := 0
+	Klammerauf := 0
+	Klammerzu := 0
+	for i < len(s) {
+		if s[i] == '(' {
+			Klammerauf++
+		} else if s[i] == ')' {
+			Klammerzu++
+		}
+		i++
+	}
+	if Klammerauf == Klammerzu {
+		return true
+	} else {
+		return false
+	}
 }

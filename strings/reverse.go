@@ -2,8 +2,13 @@ package strings
 
 // Erwartet einen String s und liefert s rückwärts zurück.
 func Reverse(s string) string {
-	// TODO
-	return ""
+	i := len(s) - 1
+	fertig := ""
+	for i >= 0 {
+		fertig += string(s[i])
+		i--
+	}
+	return fertig
 }
 
 // Erwartet zwei Strings s1 und s2 und prüft, ob der eine der andere umgedreht ist.

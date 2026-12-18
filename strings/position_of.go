@@ -5,6 +5,16 @@ package strings
 // Liefert die Länge von s, falls c nicht in s vorkommt.
 // Kommt c mehrfach vor, soll die erste Position geliefert werden.
 func PositionOf(s string, c byte) int {
-	// TODO
-	return 0
+	i := 0
+	if len(s) == 0 {
+		return 0
+	}
+	for i < len(s) {
+		if s[i] == c {
+			return i
+		}
+		i++
+	}
+
+	return len(s)
 }
